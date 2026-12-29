@@ -1,0 +1,28 @@
+{
+	"$schema": "../node_modules/@companion-module/base/assets/manifest.schema.json",
+	"type": "connection",
+	"id": "digitalprojection-highlite",
+	"name": "digitalprojection-highlite",
+	"shortname": "dp highlite",
+	"description": "Controls Digital Projection HIGHlite projectors",
+	"version": "0.0.0",
+	"license": "MIT",
+	"repository": "git+https://github.com/bitfocus/companion-module-digitalprojection-highlite.git",
+	"bugs": "https://github.com/bitfocus/companion-module-digitalprojection-highlite/issues",
+	"maintainers": [
+		{
+			"name": "Per Røine",
+			"email": "per.roine@gmail.com"
+		}
+	],
+	"runtime": {
+		"type": "node26",
+		"api": "nodejs-ipc",
+		"apiVersion": "0.0.0",
+		"entrypoint": "../src/main.js"
+	},
+	"legacyIds": ["dphighlight", "digitalprojection-highlight"],
+	"manufacturer": "Digital Projection",
+	"products": ["HIGHlite"],
+	"keywords": ["Projector"]
+}
